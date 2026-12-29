@@ -4,7 +4,7 @@
 
 🌐 **[View My Portfolio](https://full-stack-portfolio-lemon.vercel.app/)** · 💼 [LinkedIn](https://www.linkedin.com/in/mukul-pandey-274839210/) · 💻 [GitHub](https://github.com/mukulpandey2866) · 📧 [Email](mailto:mukulpandey2866@gmail.com)
 
-I'm a Software Engineer at Volkswagen Group Digital Solutions India, working on enterprise Java microservices, REST APIs, databases, and full-stack application development.
+I'm a Software Engineer at Volkswagen Group Digital Solutions India, working on enterprise Java microservices, REST APIs, database integration, and full-stack application development.
 
 I'm interested in building practical software solutions that combine reliable backend engineering, modern frontend technologies, and AI-powered features.
 
