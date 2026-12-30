@@ -9,7 +9,7 @@ I'm a Software Engineer at Volkswagen Group Digital Solutions India, working on 
 I'm interested in building practical software solutions that combine reliable backend engineering, modern frontend technologies, and AI-powered features.
 
 - 💼 Currently working with **Java, Quarkus, Spring Boot, Hibernate, REST APIs, SQL, and Vue.js**
-- 🤖 Building AI-powered applications using **React, TypeScript, Spring Boot, PostgreSQL, and the Gemini API**
+- 🤖 Building AI-powered applications using **React, TypeScript, Spring Boot, PostgreSQL, and the Gemini API integration**
 - 🧠 Background in Machine Learning, Deep Learning, and Computer Vision
 - 🚀 Interested in Full-Stack Engineering, Applied AI, and LLM integration
 
